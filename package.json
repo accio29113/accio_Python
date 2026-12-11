@@ -1,0 +1,15 @@
+{
+  "name": "accio-python-dictionary-static",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/check-static.mjs && node scripts/check-sample-results.mjs && node scripts/check-output.mjs"
+  },
+  "dependencies": {
+    "@lezer/python": "1.1.19"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
